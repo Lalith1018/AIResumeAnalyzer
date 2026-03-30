@@ -1,0 +1,34 @@
+__pycache__/
+*.py[cod]
+.Python
+venv/
+env/
+.venv/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Streamlit
+.streamlit/
+
+# Model cache
+.cache/
+~/.cache/torch/
+~/.cache/huggingface/
+
+# Data
+uploads/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+.env
+secrets.toml
